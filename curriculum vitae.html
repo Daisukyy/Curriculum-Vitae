@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <style>
+
+        body {
+            background-color: #FAF7F7; 
+            color: #333333;
+            line-height: 1.6;
+            font-family: sans-serif;
+        }
+
+        h1, h2, h3 {
+            color: #E56B6F; 
+        }
+
+        p {
+            color: #555555;
+        }
+
+        strong {
+            color: #E56B6F; 
+        }
+
+        a {
+            color: #E56B6F;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #EFBBCF; 
+        }
+
+        header {
+            background-color: #EFBBCF; 
+            color: white;
+        }
+
+        footer {
+            background-color: #E56B6F; 
+            color: white;
+        }
+
+        .card {
+            background-color: white;
+        }
+
+        .bg-light {
+            background-color: #FCEEF4;
+        }
+
+        .text-secondary {
+            color: #E56B6F;
+        }
+
+        .lead.text-muted {
+            color: #555555; 
+        }
+
+         /* telefono*/
+    @media (max-width: 767px) {
+        body { padding: 10px; }
+        header, footer { text-align: center; padding: 10px; }
+        #cv-section { flex-direction: column; }
+        aside, main { width: 100%; margin-bottom: 20px; }
+        aside img { max-width: 80px; }
+    }
+
+    /* tablet */
+    @media (min-width: 768px) and (max-width: 1024px) {
+        body { padding: 20px; }
+        header, footer { padding: 15px; }
+        aside { width: 35%; }
+        main { width: 60%; }
+        aside img { max-width: 100px; }
+    }
+
+    /* compu */
+    @media (min-width: 1025px) {
+        body { padding: 40px; }
+        aside { width: 30%; }
+        main { width: 70%; }
+        aside img { max-width: 120px; }
+    }
+
+
+    </style>
+</head>
+<body class="p-4 p-sm-5">
+    <div class="container-xl p=0">
+
+        <div class="card shadow-lg border-0 rounded-lg overflow-hidden d-flex flex-column">
+            <div id="cv-section" class="card-body p-4 p-sm-5">
+
+                <header id="header-section" class="bg-dark text-white p-4 p-sm5 rounded-lg position-relative d-flex flex-column flex-sm-row align-items-center justify-content-sm-between">
+                
+                <div class="rounded-circle overflow-hidden border-2 border-white mb-4 mb-sm-0 me-sm-4" style="width: 96px; height: 96px;">
+                    <img src="https://i.imgur.com/qczGuV3.jpeg" alt="Foto de Perfil" class="img-fluid w-100 h-100 object-fit-cover">
+                </div>
+                    <h1 class="display.5 fw-bold mb-1"> 👩‍💻 Daira Valeria Licea Oviedo </h1>
+                    <P class="h4 text-secondary"> Diseñadora web y front-end 🎨 </P>
+
+                </header>
+
+                <div class="row g-4 g-sm-5 py-4 px-4 py-sm-6 px-sm-5">
+
+                    <aside id="aside-section" class="col-md-4 mb-4 mb-md-0">
+
+                        <h2 ><strong> ✨💻 Contacto </strong></h2>
+                        <div class="space-y-2 text-muted">
+                            <p><strong> 📧 Email: </strong> dairalicea@email.com</p>
+                            <p><strong> 📱Telefono: </strong> +52 312 154 7435</p>
+                            <p><strong> 🖇️Linkedin: </strong> linkedin.com/in/dairalicea</p>
+                            <p><strong> 📍Residencia: </strong> Colima, Colima, México</p>
+                        </div>
+
+                         <hr>
+
+                         <h2 > <strong>🌍 Idiomas </strong></h2>
+                         <ul class="list-unstyled text-muted">
+                         <li> Español – Nativo</li>
+                         <li> Inglés – B2 Avanzado</li>
+                         <li> Japonés – A2 Básico</li>
+                         </ul>
+
+                        <hr>
+
+                        <h2 > 💡 Habilidades Blandas </h2>
+                        <ul class="list-unstyled text-muted">
+                        <li>🤝 Trabajo en equipo</li>
+                        <li>🗣️ Comunicación efectiva</li>
+                        <li>🎨 Creatividad</li>
+                        <li>⚡ Resolución de problemas</li>
+                        </ul>
+
+                        <hr>
+
+                        <h2 > 🎯 Intereses </h2>
+                        <ul class="list-unstyled text-muted">
+                            <li>📷 Fotografía</li>
+                            <li>🎨 Ilustración digital</li>
+                            <li>🍡 Cultura japonesa</li>
+                            <li> 🚶‍♀️‍➡️Senderismo</li>
+                        </ul>
+
+                         <hr>
+
+                        <!-- Proyectos con mini-cards -->
+                        <h2 class="h3 fw-semibold mb-4 text-secondary"> 🖼️ Proyectos </h2>
+                        
+                        <div class="p-2 mb-3" style="background-color:#FDF7FA; border-radius:10px;">
+                            <img src="https://www.animum3d.com/wp-content/uploads/2024/08/blog-belmonte-posado.jpg" alt="Proyecto 1" class="img-fluid rounded mb-2">
+                             <img src="https://www.animum3d.com/wp-content/uploads/2024/08/blog-belmonte-posado2.jpg" alt="Proyecto 1" class="img-fluid rounded mb-2">
+                            <p class="text-muted small mb-0">Modelado 3D – Blender</p>
+                        </div>
+
+                        <hr>
+
+                         <div class="p-2 mb-3" style="background-color:#FDF7FA; border-radius:10px;">
+                           <img src="https://img.freepik.com/vector-premium/plantilla-pagina-inicio-cafeteria_23-2148903181.jpg" alt="Proyecto 2" class="img-fluid rounded mb-2">
+                            <img src="https://img.freepik.com/vector-premium/plantilla-pagina-destino-cafe_23-2148903180.jpg" alt="Proyecto 2" class="img-fluid rounded mb-2">
+                           <p class="text-muted small mb-0">Portafolio Personal – HTML/CSS/JS</p>
+                         </div>
+
+                        <hr>
+
+                        <!-- Frase motivadora -->
+                        <h2 class="h3 fw-semibold mb-4 text-secondary"> ✨ Lema </h2>
+                        <p class="text-muted">"El diseño no es solo cómo se ve, sino cómo funciona." 💡</p>
+
+                        <hr>
+                        <div class="text-center mt-3">
+                        <img src="https://cdn-icons-png.flaticon.com/512/774/774920.png" alt="Flores de cerezo" class="img-fluid" style="max-width:160px;">
+                        </div>
+                    </aside>
+
+                <main id="main-section" class="col-md-8">
+
+                    <div class="d-flex-column gap-4">
+                        <article id="perfil-article" class="bg-light p-4 rounded-lg shadow-sm">
+
+                            <h2 > <strong>Perfil Profesional </strong></h2>
+                            <p class="lead text-muted"> Diseñadora web y front-end 🎨 con formación en programación 💻 y tecnologías de internet 🌐. Apasionada por la creación de interfaces intuitivas 🖥️, páginas web responsivas 📲 y modelado 3D 🧩. Busco un espacio donde aportar creatividad, innovación 💡 y soluciones digitales.</p>
+                        </article>
+
+                        <article id="perfil-article" class="bg-light p-4 rounded-lg shadow-sm">
+
+                            <h2 > <strong>💼 Experiencia Laboral </strong></h2>
+                            <p class="lead text-muted">🎨 Diseñadora Freelance – Colima, México (2022 – Actualidad) </p>
+                            <p class="lead text-muted">- Diseño y desarrollo de interfaces web enfocadas en la experiencia de usuario (UX/UI) 🖌️. </p>
+                            <p class="lead text-muted">- Creación de páginas web responsivas con HTML, CSS y JavaScript ⚡. </p>
+                            <p class="lead text-muted">- Modelado y texturizado 3D para proyectos digitales 🧩. </p>
+                            <p class="lead text-muted">- Optimización de gráficos e ilustraciones digitales 🖼️.</p>
+                            <p class="lead text-muted">🛍️ Atención al Cliente y Ventas – Papelería (2019 – 2021)</p>
+                            <p class="lead text-muted">- Atención personalizada 🙋‍♀️ y resolución de dudas.</p>
+                            <p class="lead text-muted">- Organización de inventario 📦 y manejo de caja 💰.</p>
+                            <p class="lead text-muted">- Desarrollo de habilidades de comunicación 📢 y servicio al cliente 🤝.</p>
+                            <p class="lead text-muted">🍽️ Mesera – Restaurantes locales (2017 – 2018)</p>
+                            <p class="lead text-muted">- Trato directo con clientes 👥.p>
+                            <p class="lead text-muted">- Trabajo bajo presión ⚡ y comunicación efectiva 🗣️.p>
+                            <p class="lead text-muted">- Trabajo en equipo y responsabilidad 👩‍⚕️.p>
+                            <p class="lead text-muted">- Servicio al cliente 👩‍🍳 en ambiente dinámico.</p>
+                        </article>
+
+                        <article id="perfil-article" class="bg-light p-4 rounded-lg shadow-sm">
+
+                            <h2 class="h3 fw-semibold mb-4 text-secondary"> 🎓 Formación Académica</h2>
+                            <p class="lead text-muted"> - 🎓 Licenciatura en Tecnologías de Internet – Universidad de Colima (2019 – 2023)</p>
+                             <p class="lead text-muted">- 💻 Bachillerato Técnico en Analista Programador – Universidad de Colima (2016 – 2019)</p>
+                        </article>
+
+                         <article id="perfil-article" class="bg-light p-4 rounded-lg shadow-sm">
+
+                            <h2 class="h3 fw-semibold mb-4 text-secondary"> 🛠️ Habilidades y Herramientas</h2>
+                            <p class="lead text-muted">- 🌐 Diseño web: HTML5, CSS3, JavaScript, React.</p>
+                            <p class="lead text-muted">- 🎨 UX/UI: Figma, Adobe XD.</p>
+                            <p class="lead text-muted">- 🧩 Modelado 3D: Blender, Autodesk Maya.</p>
+                            <p class="lead text-muted">- 🖼️ Diseño gráfico: Photoshop, Illustrator.</p>
+                            <p class="lead text-muted">- 🌍 Idiomas: Inglés (B2 avanzado, en progreso hacia C1).</p>
+                            <p class="lead text-muted">- 💡 Competencias: Creatividad, trabajo en equipo, comunicación, atención al detalle.</p>
+
+                        </article>
+
+                         <article id="perfil-article" class="bg-light p-4 rounded-lg shadow-sm">
+
+                            <h2 class="h3 fw-semibold mb-4 text-secondary"> 📜 Cursos y Certificaciones</h2>
+                            <p class="lead text-muted">- 📘 Certificación en Diseño de Interfaces UX/UI – Google (2023).</p>
+                            <p class="lead text-muted">- 💻 Curso en Desarrollo Front-End con React – Platzi (2022).</p>
+                            <p class="lead text-muted">- 🏅 Título de Técnica Analista Programadora – Universidad de Colima (2019).</p>
+                            <p class="lead text-muted">- 🎓 Título en Tecnologías de Internet – Universidad de Colima (2023).</p>
+
+
+                        </article>
+
+
+
+
+                    </div> <!-- div del flex del main-->
+
+                </main>
+
+                </div> <!--div que abarca el aside y el main-->
+
+            <footer id="footer-section " class="bg-dark text-white p-4 p-sm-5 mt-auto rounded-bottom-lg">
+
+                <p class="text-center text-sm"> Clase practica de programacion web grupo 3-A</p>
+
+
+            </footer>
+
+            </div> <!-- div del section-->
+
+        </div> <!-- div del card-->
+
+    </div> <!-- div del container-->
+     
+</body>
+</html>
